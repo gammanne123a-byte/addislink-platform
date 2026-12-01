@@ -171,8 +171,8 @@
     </section>
 
     <section class="card" id="customer">
-      <h2>Submit a Customer Request</h2>
-      <form id="customerForm" onsubmit="handleSubmit(event, 'customerStatus', 'Thank you! Your customer request has been recorded. Online submission will be activated soon.')">
+      <form id="customerForm" action="https://formspree.io/f/mgakgajq" method="POST">
+
         <label for="custName">Full Name</label>
         <input id="custName" name="custName" required placeholder="Your name" />
 
@@ -200,7 +200,7 @@
 
     <section class="card" id="provider">
       <h2>Register as a Provider</h2>
-      <form id="providerForm" onsubmit="handleSubmit(event, 'providerStatus', 'Thank you! Your provider registration has been recorded. Online submission will be activated soon.')">
+<form id="providerForm" action="https://formspree.io/f/mdegqeqg" method="POST">
         <label for="provBusiness">Business Name</label>
         <input id="provBusiness" name="provBusiness" required placeholder="Your business name" />
 
@@ -227,16 +227,8 @@
     <p>Connecting People. Coordinating Opportunities.</p>
   </footer>
 
-  <script>
-    function handleSubmit(event, statusId, message) {
-      event.preventDefault();
-      const statusEl = document.getElementById(statusId);
-      if (statusEl) {
-        statusEl.textContent = message;
-        statusEl.style.display = "block";
-      }
-      event.target.reset();
-    }
-  </script>
-</body>
+  
+  </body>
 </html>
+
+
